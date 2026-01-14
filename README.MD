@@ -1,6 +1,6 @@
-# **Gowit QA Automation Case Study**
+# **QA Automation Case Study**
 
-This repository contains the test automation solution for the Gowit QA Case Study. The project implements a scalable framework covering both UI Automation (using Page Object Model) and API Automation (using Service Object Model with Mock Data).
+This repository contains the test automation solution for a QA case study. The project implements a scalable framework covering both UI Automation (using Page Object Model) and API Automation (using Service Object Model with Mock Data).
 
 ## **🛠 Tech Stack**
 
@@ -57,7 +57,7 @@ Navigate to the project directory:
 ```text
 Bash
 
-cd Gowit-Automation-CaseStudy
+cd qa-automation-case-study
 ```
 Install dependencies:
 
